@@ -1,0 +1,19 @@
+{
+  "candidateId": "fb84a3ca-2474-4fe1-8836-c137273ccb48",
+  "projectId": "brand-terminal-design-system-design-md-7a36b0",
+  "runId": "64a3dd20-4809-4b5f-b6f6-3226a134e066",
+  "conversationId": "fc387029-da0d-4f13-9044-26ab26e5b6d6",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1783862778098
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1288,
+      "copied": true
+    }
+  ]
+}
